@@ -1,4 +1,4 @@
-# Full-Duplex Self-Interference Cancellation — Soham Mapara (MS23BTECH11031)
+# Full-Duplex Self-Interference Cancellation — Soham Mapara
 
 Simulation study of a full-duplex radio with a digital linear canceller: which imperfections limit the cancellation and what each block requires.
 
