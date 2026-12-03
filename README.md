@@ -1,0 +1,2 @@
+# A-comprehensive-study-of-Self-Interference-Cancellation-Linear-in-Full-Duplex-Radio
+Waveform level simulation of a full-duplex radio where each RF block(PA,LNA,DAC,ADC,filters) is modelled and verified against theory. It then studies how block parameters and hardware imperfections (amplifier nonlinearity, quantization noise in data converters, etc.) limit the linear canceller and how much they desensitize the receiver.
