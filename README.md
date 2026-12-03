@@ -47,4 +47,4 @@ jupyter notebook
 - Open any notebook in `notebooks/` and run all cells. Every notebook imports `sicsim.py` from the same folder, so run it from there.
 - The notebooks are saved with their outputs, so the results and figures can be read on GitHub without running anything.
 - Some notebooks (X2–X6) take several minutes to an hour. They store finished runs in `notebooks/cache/`, so a rerun is fast; delete that folder after changing `sicsim.py`. Figures that the notebooks save go to `notebooks/fig/`.
-- The report: `cd 1_main_report` and run `pdflatex merged_report.tex` twice (or upload the folder to Overleaf).
+
