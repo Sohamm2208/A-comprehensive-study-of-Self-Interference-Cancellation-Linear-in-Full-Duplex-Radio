@@ -1,6 +1,6 @@
 # Full-Duplex Self-Interference Cancellation — Soham Mapara (MS23BTECH11031)
 
-Simulation study of a full-duplex radio with a digital linear canceller: which imperfections limit the cancellation and what each block requires. Latest versions as of 3 December 2026.
+Simulation study of a full-duplex radio with a digital linear canceller: which imperfections limit the cancellation and what each block requires.
 
 All results are in dB relative to the thermal noise at the LNA input (−108.98 dBm in 1 MHz); the criterion is 1 dB desense (interference at most −5.87 dB re noise).
 
